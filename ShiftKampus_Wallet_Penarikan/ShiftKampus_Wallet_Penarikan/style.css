@@ -1,0 +1,51 @@
+/* =========================================================
+   STYLE.CSS - Gaya Kustom, Animasi & Laser Scanner QR
+   ========================================================= */
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-up {
+  animation: slideUp 0.25s ease-out forwards;
+}
+
+.shift-card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.shift-card:hover {
+  box-shadow: 0 8px 20px -6px rgba(79, 70, 229, 0.12);
+}
+
+/* Animasi garis laser pemindai QR naik-turun */
+@keyframes scanLaser {
+  0% {
+    top: 10%;
+  }
+  50% {
+    top: 88%;
+  }
+  100% {
+    top: 10%;
+  }
+}
+
+.qr-scan-line {
+  animation: scanLaser 2.2s ease-in-out infinite;
+}
